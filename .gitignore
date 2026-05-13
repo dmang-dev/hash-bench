@@ -1,0 +1,7 @@
+# Umbrella repo is README-only; nothing to ignore for now.
+# Editor / OS noise:
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
